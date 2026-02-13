@@ -131,3 +131,5 @@ _core/master/master.db
 .legacy/
 ai_summary.pdf
 manager.sh
+services/public/*
+_core/caddy/conf.d/_*.caddy
